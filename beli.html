@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transaksi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+        <img src="logo.png">
+        <h3>WHD Counter</h3>
+        <ul>
+            <li><a href="beli.html"><i class='bx  bx-cart'></i></a></li>
+            <li><a href="transaksi.html"><i class='bx  bx-notepad'></i></a></li>
+        </ul>
+    </div>
+
+    <div class="main">
+        <div class="card">
+            <h3>Form Transaksi</h3>
+
+            <label>ID Transaksi</label>
+            <input type="text" id="id_transaksi">
+
+            <label>Nama Pembeli</label>
+            <input type="text" id="nama_pelanggan">
+
+            <label>Jenis</label>
+            <select id="jenis" onchange="ubahForm()">
+                <option value="Pulsa">Pulsa</option>
+                <option value="Elektronik">Elektronik</option>
+            </select>
+
+            <div id="formPulsa">
+                <label>No Telp</label>
+                <input type="text" id="no_telp">
+                <label>Nominal</label>
+                <input type="text" id="nominal">
+            </div>
+
+            <div id="formBarang" style="display:none;">
+                <label>Nama Barang</label>
+                <input type="text" id="nama_barang">
+                <label>Harga</label>
+                <input type="text" id="harga">
+                <label>Jumlah</label>
+                <input type="text" id="jumlah">
+            </div>
+
+            <label>Total</label>
+            <input type="text" id="total">
+
+            <button onclick="simpanData()" class="btn-primary">Simpan</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="beli.js"></script>
+</body>
+</html>
